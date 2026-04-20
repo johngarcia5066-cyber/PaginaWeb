@@ -1,0 +1,289 @@
+body {
+    background-color: #6B3DF5;
+    padding: 0;
+    margin: 0;
+}
+
+/* Carrito de compras */
+.carrito {
+  position: absolute;
+  cursor: pointer;
+  margin-left: 10px;
+}
+
+.carrito img {
+  width: 40px;
+}
+
+.contador {
+  position: absolute;
+  top: -5px;
+  right: -5px;
+  background: rgb(0, 0, 0);
+  color: white;
+  border-radius: 50%;
+  padding: 5px 8px;
+  font-size: 12px;
+}
+
+.carrito-popup {
+  position: absolute;
+  right: 0;
+  top: 60px;
+  background: black;
+  color: white;
+  width: 300px;
+  display: none;
+  padding: 10px;
+  border: 1px solid #6B3DF5;
+}
+
+/* LOGO COHETE Y TITULO MAYOR */
+.header {
+  display: flex;
+  justify-content: center; 
+  align-items: center;                   
+  margin-top: 10px;
+}
+
+.titulo {
+    font-family: "Inter", sans-serif;
+    font-weight: 700;
+    text-align: center;
+    margin-top: 10px;
+    font-size: 50px;
+}
+
+.logo {
+    width: 50px;
+    transform: translateY(-2px);
+}
+
+/* MENÚ */
+.menu {
+    display: flex;
+    width: 100%;
+}
+
+.menu a {
+    flex: 1;
+    text-align: center;
+    padding: 12px;
+    text-decoration: none;
+    font-family: 'Inter', sans-serif;
+    color: #6B3DF5;
+    background-color: #000;
+    border: 1px solid #6B3DF5;
+}
+
+/* BUSCADOR */
+.contenedor-busqueda {
+    display: flex;
+    justify-content: flex-end;
+    padding: 10px 0;
+}
+
+.contenedor-busqueda input {
+    width: 220px;
+    padding: 8px;
+    background-color: black;
+    color: #6B3DF5;
+    border: 1px solid #6B3DF5;
+    outline: none;
+    border-radius: 20px;
+}
+
+.contenedor-busqueda input::placeholder {
+    color: #6B3DF5;
+}
+
+/* TÍTULO MENOR */
+.titulo2 {
+    font-family: "Honk", sans-serif;
+    font-size: 58px;
+    text-align: center;
+}
+
+/* IMÁGENES */
+.contenedor-img {
+    position: relative;
+    width: 100%;
+}
+
+.img-base {
+    width: 95%;
+    transform: scaleX(-1);
+    margin-top: 190px;
+}
+
+.img-top {
+    position: absolute; 
+    right: 1px;        
+    width: 57%;
+    top: 0;
+}
+
+.logo-seccion {
+    position: absolute;
+    width: 200px;
+    padding-left: 200px;
+}
+
+/* PRODUCTOS */
+.productos {
+    display: flex;
+    width: 100%;
+    margin-top: 20px;
+    background-color: black;
+}
+
+.producto {
+    flex: 1;
+    text-align: center;
+    border: 1px solid #6B3DF5;
+    background-color: #111;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.producto h3 {
+    background-color: #000;
+    color: #6B3DF5;
+    margin: 0;
+    padding: 10px;
+    font-family: 'Inter', sans-serif;
+    font-size: 18px;
+}
+
+.producto img {
+    width: 80%;
+    height: 200px;
+    object-fit: contain;
+    background-color: #eee;
+    padding: 10px;
+    margin: auto;
+}
+
+.precio {
+    background-color: #000;
+    color: rgb(255, 255, 255);
+    margin: 0;
+    padding: 10px;
+    font-weight: bold;
+}
+
+/* Botones productos */
+.btn-agregar {
+  background-color: #6B3DF5;
+  color: white;
+  border: none;
+  padding: 10px;
+  cursor: pointer;
+  margin: 10px;
+  border-radius: 5px;
+  font-family: 'Inter', sans-serif;
+}
+
+.btn-agregar:hover {
+  background-color: #4c2bbd;
+}
+
+/* EFECTO HOVER */
+.producto:hover {
+    transform: scale(1.03);
+    transition: 0.3s;
+    box-shadow: 0 0 15px #6B3DF5;
+}
+
+.footer {
+  background-color: #000;
+  width: 100%;
+  margin-top: 0; 
+  padding: 40px 0 20px; 
+  font-family: 'Inter', sans-serif;
+}
+
+/* CONTENEDOR CENTRADO */
+.footer-container {
+  max-width: 1200px;
+  margin: auto;
+  padding: 0 40px; 
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+}
+
+/* COLUMNAS */
+.footer-left,
+.footer-right {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+/* ITEMS */
+.item {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  font-size: 16px;
+  transition: 0.3s;
+}
+
+.item:hover {
+  transform: translateX(5px);
+}
+
+/* ICONOS */
+.item img {
+  width: 30px;
+  height: 30px;
+  object-fit: contain;
+}
+
+/* COLORES IZQUIERDA */
+.footer-left .item:nth-child(1) span {
+  color: #1877f2;
+}
+
+.footer-left .item:nth-child(2) span {
+  color: #e1306c;
+}
+
+.footer-left .item:nth-child(3) span {
+  color: #25d366;
+}
+
+/* DERECHA */
+.footer-right .item span {
+  color: #a855f7;
+}
+
+/* TEXTO ABAJO */
+.footer-bottom {
+  text-align: center;
+  margin-top: 30px;
+  font-size: 13px;
+  color: #a855f7;
+}
+
+/* Facebook azul */
+.footer-left .item:nth-child(1) img {
+  filter: invert(34%) sepia(96%) saturate(4642%) hue-rotate(200deg) brightness(95%) contrast(95%);
+}
+
+/* Instagram rosa */
+.footer-left .item:nth-child(2) img {
+  filter: invert(42%) sepia(62%) saturate(4067%) hue-rotate(320deg) brightness(94%) contrast(89%);
+}
+
+/* WhatsApp verde */
+.footer-left .item:nth-child(3) img {
+  filter: invert(52%) sepia(83%) saturate(477%) hue-rotate(75deg) brightness(88%) contrast(88%);
+}
+
+/* Íconos derecha (morado vivo) */
+.footer-right .item img {
+  filter: invert(48%) sepia(76%) saturate(550%) hue-rotate(260deg) brightness(110%) contrast(110%);
+}

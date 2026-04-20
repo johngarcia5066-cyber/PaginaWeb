@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="styles.css">
+
+  <!-- Fuentes -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Honk:MORF@15&display=swap" rel="stylesheet">
+
+  <title>Helyc</title> 
+</head>
+<body>
+
+<!-- carrito -->
+<div class="carrito">
+<img src="/icon/carrito-de-compras.png" alt="Carrito">
+<span class="contador">0</span>
+</div>
+
+<div class="carrito-popup">
+<ul id="lista-carrito"></ul>
+<p id="total">Total: $0</p>
+</div>
+
+<header class="header">
+    <img src="/icon/cohete.png" class="logo">
+    <h1 class="titulo">Helyc</h1>
+</header>
+
+<nav class="menu">
+    <a href="#">INICIO</a>
+    <a href="#">COMPONENTES</a>
+    <a href="#">CONTACTO</a>
+</nav>
+
+<div class="contenedor-busqueda">
+    <input type="text" placeholder="Buscar">
+</div>
+
+<h2 class="titulo2">¡Potencia tu PC con los mejores componentes!</h2>
+
+<img src="/icon/velocimetro.png" class="logo-seccion">
+
+<div class="contenedor-img">
+    <img src="/image/tor.jpg" class="img-base">
+    <img src="/image/vent.webp" class="img-top">
+</div>
+
+<!-- PRODUCTOS -->
+<div class="productos">
+    <div class="producto" data-id="1">
+        <h3>RAM</h3>
+        <img src="/image/ram.jpg">
+        <p class="precio">800.000</p>
+        <button class="btn-agregar">Agregar al carrito</button>
+    </div>
+
+    <div class="producto" data-id="2">
+        <h3>GRAFICA</h3>
+        <img src="/image/grafica.jpg">
+        <p class="precio">950.000</p>
+        <button class="btn-agregar">Agregar al carrito</button>
+    </div>
+
+    <div class="producto" data-id="3">
+        <h3>PLACA BASE</h3>
+        <img src="/image/placabase.jpg">
+        <p class="precio">1.300.000</p>
+        <button class="btn-agregar">Agregar al carrito</button>
+    </div>
+</div>
+
+<footer class="footer">
+  <div class="footer-container">
+    
+    <!-- IZQUIERDA -->
+    <div class="footer-left">
+      <div class="item">
+        <img src="/icon/facebook.png" alt="facebook">
+        <span>facebook.com/HelycTech</span>
+      </div>
+
+      <div class="item">
+        <img src="/icon/instagram.png" alt="instagram">
+        <span>@helyc.tech</span>
+      </div>
+
+      <div class="item">
+        <img src="/icon/whatsapp.png" alt="whatsapp">
+        <span>+57 300 458 7392</span>
+      </div>
+    </div>
+
+    <!-- DERECHA -->
+    <div class="footer-right">
+      <div class="item">
+        <img src="/icon/caja.png" alt="envios">
+        <span>Envíos a todo el país</span>
+      </div>
+
+      <div class="item">
+        <img src="/icon/metodo-de-pago.png" alt="pagos">
+        <span>Pagos seguros</span>
+      </div>
+
+      <div class="item">
+        <img src="/icon/llave-inglesa.png" alt="garantia">
+        <span>Garantía en productos</span>
+      </div>
+    </div>
+
+  </div>
+
+  <div class="footer-bottom">
+    © 2026 Helyc - Todos los derechos reservados
+  </div>
+</footer>
+<script src="/index.js"></script>
+</body>
+</html>
